@@ -10,9 +10,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rajan-karmaker/restaurant-directory.git"
+    "url": "https://github.com/rajankarmakar/iscon-eats.git"
   },
-  "homepage": "https://restaurant-directory.vercel.app",
+  "homepage": "https://iscon-eats.vercel.app",
   "keywords": [
     "restaurant",
     "directory",
