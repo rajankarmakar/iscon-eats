@@ -3,8 +3,8 @@ import { ClerkProvider } from "@clerk/nextjs";
 import { Providers } from "./providers";
 
 export const metadata: Metadata = {
-  title: "Khabar Khoj — Restaurant Directory Bangladesh",
-  description: "Discover the best restaurants across Bangladesh",
+  title: "ISKCON Eats — ISKCON Restaurant Directory Bangladesh",
+  description: "Discover the best ISKCON restaurants across Bangladesh",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
