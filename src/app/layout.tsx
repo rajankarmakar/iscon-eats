@@ -5,6 +5,9 @@ import { Providers } from "./providers";
 export const metadata: Metadata = {
   title: "ISKCON Eats — ISKCON Restaurant Directory Bangladesh",
   description: "Discover the best ISKCON restaurants across Bangladesh",
+  icons: {
+    icon: '/favicon.ico',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
