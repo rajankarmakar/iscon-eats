@@ -1,4 +1,4 @@
-# 🍽️ ISCON Restaurant Directory Bangladesh
+# 🍽️ ISKCON Restaurant Directory Bangladesh
 
 A full-stack Next.js restaurant directory for Bangladesh with auth, filtering, and image uploads.
 

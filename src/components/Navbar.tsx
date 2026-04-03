@@ -68,7 +68,7 @@ export function Navbar() {
                 color="stone.800"
                 letterSpacing="-0.02em"
               >
-                ISCON Eats
+                ISKCON Eats
               </Text>
             </HStack>
           </Link>

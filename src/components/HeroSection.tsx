@@ -53,7 +53,7 @@ export function HeroSection() {
             letterSpacing="0.1em"
             textTransform="uppercase"
           >
-            🇧🇩 ISCON Restaurant Directory Bangladesh
+            🇧🇩 ISKCON Restaurant Directory Bangladesh
           </Badge>
 
           <Text
@@ -64,7 +64,7 @@ export function HeroSection() {
             lineHeight="1.15"
             letterSpacing="-0.02em"
           >
-            Discover Great ISCON Restaurants{" "}
+            Discover Great ISKCON Restaurants{" "}
             <Text as="span" color="brand.400">
               Across Bangladesh
             </Text>
@@ -76,7 +76,7 @@ export function HeroSection() {
             maxW="480px"
             lineHeight="1.6"
           >
-            Explore ISCON restaurants from every corner of the country — from Dhaka's iconic eateries to entire country.
+            Explore ISKCON restaurants from every corner of the country — from Dhaka's iconic eateries to entire country.
           </Text>
 
           <HStack spacing={6} pt={2}>

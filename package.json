@@ -1,7 +1,7 @@
 {
-  "name": "iscon-eats",
+  "name": "iskcon-eats",
   "version": "0.1.0",
-  "description": "ISCON Restaurant Directory Bangladesh",
+  "description": "ISKCON Restaurant Directory Bangladesh",
   "author": {
     "name": "Rajan Karmaker",
     "email": "rajankarmakar2@gmail.com",
@@ -17,7 +17,7 @@
     "restaurant",
     "directory",
     "bangladesh",
-    "iscon"
+    "iskcon"
   ],
   "private": true,
   "scripts": {
