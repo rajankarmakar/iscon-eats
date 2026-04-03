@@ -1,6 +1,24 @@
 {
-  "name": "restaurant-directory",
+  "name": "iscon-eats",
   "version": "0.1.0",
+  "description": "ISCON Restaurant Directory Bangladesh",
+  "author": {
+    "name": "Rajan Karmaker",
+    "email": "rajankarmakar2@gmail.com",
+    "url": "https://rajankarmaker.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rajan-karmaker/restaurant-directory.git"
+  },
+  "homepage": "https://restaurant-directory.vercel.app",
+  "keywords": [
+    "restaurant",
+    "directory",
+    "bangladesh",
+    "iscon"
+  ],
   "private": true,
   "scripts": {
     "dev": "next dev",
