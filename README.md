@@ -1,4 +1,4 @@
-# 🍽️ Khabar Khoj — Restaurant Directory Bangladesh
+# 🍽️ ISCON Restaurant Directory Bangladesh
 
 A full-stack Next.js restaurant directory for Bangladesh with auth, filtering, and image uploads.
 
@@ -140,14 +140,5 @@ The upazila list in `src/data/bangladesh.ts` includes common upazilas for the mo
 District IDs match the `id` field in the `districts` array.
 
 ---
-
-## Deployment
-
-Deploy to Vercel in one click:
-
-1. Push to GitHub
-2. Import in [vercel.com](https://vercel.com)
-3. Add all environment variables
-4. Deploy ✅
 
 MongoDB Atlas free tier works perfectly for this project.
