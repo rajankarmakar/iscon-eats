@@ -53,7 +53,7 @@ export function HeroSection() {
             letterSpacing="0.1em"
             textTransform="uppercase"
           >
-            🇧🇩 ইসকন রেস্তোরাঁ ডিরেক্টরি বাংলাদেশ
+            🇧🇩 ISCON Restaurant Directory Bangladesh
           </Badge>
 
           <Text
@@ -64,9 +64,9 @@ export function HeroSection() {
             lineHeight="1.15"
             letterSpacing="-0.02em"
           >
-            সেরা ইসকন রেস্তোরাঁগুলো খুঁজে নিন{" "}
+            Discover Great ISCON Restaurants{" "}
             <Text as="span" color="brand.400">
-              সারা বাংলাদেশে
+              Across Bangladesh
             </Text>
           </Text>
 
@@ -76,14 +76,14 @@ export function HeroSection() {
             maxW="480px"
             lineHeight="1.6"
           >
-            দেশের প্রতিটি কোণ থেকে ইসকন রেস্তোরাঁগুলো ঘুরে দেখুন — ঢাকার বিখ্যাত রেস্তোরাঁগুলো থেকে শুরু করে সারা দেশ জুড়ে।
+            Explore ISCON restaurants from every corner of the country — from Dhaka's iconic eateries to entire country.
           </Text>
 
           <HStack spacing={6} pt={2}>
             {[
-              { label: "বিভাগ", value: "৮" },
-              { label: "জেলা", value: "৬৪" },
-              { label: "প্রতিদিন বাড়ছে", value: "∞" },
+              { label: "Division", value: "8" },
+              { label: "District", value: "64" },
+              { label: "Growing daily", value: "∞" },
             ].map((stat) => (
               <Box key={stat.label}>
                 <Text

@@ -58,7 +58,7 @@ export function Navbar() {
                 justifyContent="center"
               >
                 <Text color="white" fontWeight="700" fontSize="sm" fontFamily="heading">
-                  খ
+                 🥢
                 </Text>
               </Box>
               <Text
@@ -68,7 +68,7 @@ export function Navbar() {
                 color="stone.800"
                 letterSpacing="-0.02em"
               >
-                ইসকন রেস্তোরাঁ খোঁজ
+                ISCON Eats
               </Text>
             </HStack>
           </Link>

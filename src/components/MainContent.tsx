@@ -27,7 +27,7 @@ export function MainContent() {
       {/* Toolbar */}
       <Flex align="center" justify="space-between" mb={4}>
         <Text fontFamily="heading" fontSize="xl" fontWeight="600" color="stone.800">
-        রেস্তোরাঁ
+        Restaurants
         </Text>
         {isSignedIn && (
           <Button variant="solid" size="sm" onClick={onOpen} leftIcon={<span>＋</span>}>

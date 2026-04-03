@@ -75,7 +75,7 @@ export function FilterBar({ total }: FilterBarProps) {
       >
         <HStack spacing={3}>
           <Text fontWeight="600" fontSize="sm" color="stone.700" letterSpacing="0.04em" textTransform="uppercase">
-          ফিল্টার ও অনুসন্ধান
+          Filter & Search
           </Text>
           {activeFilterCount > 0 && (
             <Badge colorScheme="orange" variant="solid" fontSize="xs">
@@ -111,14 +111,14 @@ export function FilterBar({ total }: FilterBarProps) {
             {/* Search */}
             <Box flex="2" minW={{ base: "full", md: "220px" }}>
               <Text fontSize="xs" fontWeight="500" color="stone.500" mb={1} textTransform="uppercase" letterSpacing="0.06em">
-              অনুসন্ধান
+              Search
               </Text>
               <InputGroup size="sm">
                 <InputLeftElement pointerEvents="none" color="stone.400" fontSize="sm">
                   🔍
                 </InputLeftElement>
                 <Input
-                  placeholder="নাম, ঠিকানা বা ফোন..."
+                  placeholder="Name, address or phone..."
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}
                   fontSize="sm"
@@ -130,11 +130,11 @@ export function FilterBar({ total }: FilterBarProps) {
             {/* Division */}
             <Box flex="1" minW={{ base: "full", md: "150px" }}>
               <Text fontSize="xs" fontWeight="500" color="stone.500" mb={1} textTransform="uppercase" letterSpacing="0.06em">
-              বিভাগ
+              Division
               </Text>
               <Select
                 size="sm"
-                placeholder="সকল বিভাগ"
+                placeholder="All divisions"
                 value={division}
                 onChange={(e) => setDivision(e.target.value)}
                 fontSize="sm"
@@ -148,11 +148,11 @@ export function FilterBar({ total }: FilterBarProps) {
             {/* District */}
             <Box flex="1" minW={{ base: "full", md: "150px" }}>
               <Text fontSize="xs" fontWeight="500" color="stone.500" mb={1} textTransform="uppercase" letterSpacing="0.06em">
-              জেলা
+              District
               </Text>
               <Select
                 size="sm"
-                placeholder="সকল জেলা"
+                placeholder="All districts"
                 value={district}
                 onChange={(e) => setDistrict(e.target.value)}
                 isDisabled={!division}
@@ -167,11 +167,11 @@ export function FilterBar({ total }: FilterBarProps) {
             {/* Upazila */}
             <Box flex="1" minW={{ base: "full", md: "150px" }}>
               <Text fontSize="xs" fontWeight="500" color="stone.500" mb={1} textTransform="uppercase" letterSpacing="0.06em">
-              উপজেলা
+              Upazila
               </Text>
               <Select
                 size="sm"
-                placeholder="সকল উপজেলা"
+                placeholder="All upazilas"
                 value={upazila}
                 onChange={(e) => setUpazila(e.target.value)}
                 isDisabled={!district || filteredUpazilas.length === 0}
