@@ -203,7 +203,12 @@ export function RestaurantDetail({ id }: { id: string }) {
                   <VStack align="stretch" spacing={3}>
                     <DetailRow icon="📍" label="Address" value={restaurant.address} />
                     {restaurant.phone && (
-                      <DetailRow icon="📞" label="Phone" value={restaurant.phone} />
+                      <DetailRow
+                        icon="📞"
+                        label="Phone"
+                        value={restaurant.phone}
+                        href={`tel:${restaurant.phone.replace(/[^\d+]/g, "")}`}
+                      />
                     )}
                     {restaurant.addedByName && (
                       <DetailRow icon="👤" label="Listed by" value={restaurant.addedByName} />
@@ -239,7 +244,17 @@ export function RestaurantDetail({ id }: { id: string }) {
   );
 }
 
-function DetailRow({ icon, label, value }: { icon: string; label: string; value: string }) {
+function DetailRow({
+  icon,
+  label,
+  value,
+  href,
+}: {
+  icon: string;
+  label: string;
+  value: string;
+  href?: string;
+}) {
   return (
     <Box>
       <Text fontSize="10px" fontWeight="600" color="stone.400" textTransform="uppercase" letterSpacing="0.08em" mb={0.5}>
@@ -247,7 +262,13 @@ function DetailRow({ icon, label, value }: { icon: string; label: string; value:
       </Text>
       <HStack align="flex-start" spacing={2}>
         <Text fontSize="sm" flexShrink={0}>{icon}</Text>
-        <Text fontSize="sm" color="stone.700" lineHeight="1.5">{value}</Text>
+        {href ? (
+          <ChakraLink href={href} fontSize="sm" color="brand.600" lineHeight="1.5">
+            {value}
+          </ChakraLink>
+        ) : (
+          <Text fontSize="sm" color="stone.700" lineHeight="1.5">{value}</Text>
+        )}
       </HStack>
     </Box>
   );

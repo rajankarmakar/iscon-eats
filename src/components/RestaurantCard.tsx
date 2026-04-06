@@ -27,6 +27,10 @@ function getDistrictName(id: string) {
 }
 
 export function RestaurantCard({ restaurant }: RestaurantCardProps) {
+  const phoneHref = restaurant.phone
+    ? `tel:${restaurant.phone.replace(/[^\d+]/g, "")}`
+    : null;
+
   return (
     <Link href={`/restaurants/${restaurant._id}`} style={{ textDecoration: "none", display: "block", height: "100%" }}>
       <Box
@@ -121,8 +125,28 @@ export function RestaurantCard({ restaurant }: RestaurantCardProps) {
           </Text>
 
           {/* Phone */}
-          {restaurant.phone && (
-            <Text fontSize="sm" color="stone.600" fontWeight="500">
+          {restaurant.phone && phoneHref && (
+            <Text
+              as="span"
+              fontSize="sm"
+              color="brand.600"
+              fontWeight="500"
+              cursor="pointer"
+              role="link"
+              tabIndex={0}
+              onClick={(event) => {
+                event.preventDefault();
+                event.stopPropagation();
+                window.location.href = phoneHref;
+              }}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  event.stopPropagation();
+                  window.location.href = phoneHref;
+                }
+              }}
+            >
               📞 {restaurant.phone}
             </Text>
           )}
