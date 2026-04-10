@@ -19,7 +19,7 @@ export default function RootLayout({
                 <head>
                     <meta
                         name="google-site-verification"
-                        content="ERS55WGQ15-u-oK06dhVbAq-kr2UIJ78ty2BpY7Bbk0"
+                        content="yVeXehqNPvdUIKLsxPG5peBudyqxZuY0bc2HRj_lBy0"
                     />
                     <link rel="icon" href="/favicon.png" />
                     <link
